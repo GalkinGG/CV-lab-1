@@ -1,0 +1,19 @@
+Classification report (test) — myresnet_scratch
+
+              precision    recall  f1-score   support
+
+       Beige     0.6882    0.7111    0.6995        90
+       Black     0.8766    0.8922    0.8844       900
+        Blue     0.9187    0.9044    0.9115       900
+       Brown     0.7879    0.7591    0.7732       137
+       Green     0.8440    0.7863    0.8142       117
+        Grey     0.8064    0.8100    0.8082       900
+      Orange     0.8293    0.8095    0.8193        84
+         Red     0.9821    0.9767    0.9794       900
+      Silver     0.8753    0.8811    0.8782       900
+       White     0.9623    0.9644    0.9634       900
+      Yellow     0.9223    0.9500    0.9360       100
+
+    accuracy                         0.8956      5928
+   macro avg     0.8630    0.8586    0.8606      5928
+weighted avg     0.8957    0.8956    0.8956      5928

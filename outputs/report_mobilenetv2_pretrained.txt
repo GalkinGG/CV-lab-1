@@ -1,0 +1,19 @@
+Classification report (test) — mobilenetv2_pretrained
+
+              precision    recall  f1-score   support
+
+       Beige     0.8205    0.7111    0.7619        90
+       Black     0.8894    0.9200    0.9044       900
+        Blue     0.9484    0.9189    0.9334       900
+       Brown     0.8143    0.8321    0.8231       137
+       Green     0.8783    0.8632    0.8707       117
+        Grey     0.8411    0.8411    0.8411       900
+      Orange     0.8235    0.8333    0.8284        84
+         Red     0.9899    0.9789    0.9844       900
+      Silver     0.8997    0.9167    0.9081       900
+       White     0.9756    0.9767    0.9761       900
+      Yellow     0.9596    0.9500    0.9548       100
+
+    accuracy                         0.9178      5928
+   macro avg     0.8946    0.8856    0.8897      5928
+weighted avg     0.9182    0.9178    0.9179      5928
